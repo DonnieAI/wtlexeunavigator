@@ -1,0 +1,262 @@
+[
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_d3334ae3",
+    "label":"Energy Community"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/3715",
+    "label":"European Atomic Energy Society"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/1034",
+    "label":"International Atomic Energy Agency"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/1024",
+    "label":"International Energy Agency"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_7bf10a38",
+    "label":"International Renewable Energy Agency"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/428",
+    "label":"Nuclear Energy Agency"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/6320",
+    "label":"energy crop"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/4892",
+    "label":"bioenergy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/747",
+    "label":"electrical energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/749",
+    "label":"geothermal energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/750",
+    "label":"hydraulic energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/753",
+    "label":"nuclear energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/754",
+    "label":"renewable energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/744",
+    "label":"soft energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/756",
+    "label":"solar energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/2256",
+    "label":"solar energy end-use applications"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/757",
+    "label":"thermal energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/752",
+    "label":"tidal energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/743",
+    "label":"wave energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/748",
+    "label":"wind energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/3538",
+    "label":"energy resources"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/435164",
+    "label":"energy cooperation"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/6079",
+    "label":"European Energy Charter"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/3736",
+    "label":"agro-energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/2127",
+    "label":"available energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/466",
+    "label":"available energy resources"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_6c8b04b9",
+    "label":"energy audit"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/142",
+    "label":"energy consumption"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/203",
+    "label":"energy conversion"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/308",
+    "label":"energy crisis"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/378",
+    "label":"energy demand"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/475",
+    "label":"energy distribution"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/6697",
+    "label":"energy diversification"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/6700",
+    "label":"energy efficiency"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/5861",
+    "label":"energy grid"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/3737",
+    "label":"energy industry"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/534",
+    "label":"energy law"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/2945",
+    "label":"energy recovery"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/2917",
+    "label":"energy research"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/642",
+    "label":"energy saving"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/1685",
+    "label":"energy site"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_22f8c0e6",
+    "label":"energy statistics"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/4293",
+    "label":"energy storage"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/2312",
+    "label":"energy supply"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/4420",
+    "label":"energy technology"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/4507",
+    "label":"energy transport"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/4629",
+    "label":"energy use"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/3741",
+    "label":"energy-generating product"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/746",
+    "label":"hard energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/4631",
+    "label":"peaceful use of energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/5201",
+    "label":"self-sufficiency in energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/2498",
+    "label":"energy policy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/2715",
+    "label":"energy production"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/2654",
+    "label":"price of energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/100159",
+    "label":"66 ENERGY"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/100263",
+    "label":"6606 energy policy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/100267",
+    "label":"6626 soft energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_d8d35f08",
+    "label":"EU energy policy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/4886",
+    "label":"energy market"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_eb46b396",
+    "label":"marine energy"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/447917",
+    "label":"European Union Agency for the Cooperation of Energy Regulators"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_87617344",
+    "label":"EU energy label"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_e8e1003b",
+    "label":"offshore wind energy production"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_86d7db98",
+    "label":"energy transition"
+  },
+  {
+    "concept":"http:\/\/eurovoc.europa.eu\/c_525f45d9",
+    "label":"energy poverty"
+  }
+]

@@ -1,0 +1,11 @@
+[project]
+name = "ENERDESKSUITE_IT"
+version = "0.1.0"
+requires-python = "==3.12.6"
+dependencies = [
+    "bs4>=0.0.2",
+    "lxml>=6.0.2",
+    "sparqlwrapper>=2.0.0",
+    "streamlit>=1.54.0",
+]
+

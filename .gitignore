@@ -1,0 +1,2 @@
+git .venv/
+.streamlit/secrets.toml
